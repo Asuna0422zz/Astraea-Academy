@@ -6,15 +6,27 @@
 
 **V1.3 测试版**　·　湖岛湿地　·　Unreal Engine 5.9
 
-[沿途实景](#沿途实景)　·　[版本说明](#版本说明)　·　[画面来源](images/README.md)
+[**下载 Windows 测试版**](https://github.com/lihaoyang20070422-cmd/Astraea-Academy/releases/download/v1.3-beta/Astraea-Academy-v1.3-beta-Win64.zip)　·　[实机图集](https://lihaoyang20070422-cmd.github.io/Astraea-Academy/)　·　[版本说明](#版本说明)　·　[画面来源](images/README.md)
 
 </div>
 
-[![暮色中的湖心学院，洞口石栏前站着一名披蓝斗篷的旅人](images/01-rock-gate.jpg)](images/01-rock-gate.jpg)
+[![暮色中的湖心学院，洞口石栏前站着一名披蓝斗篷的旅人](images/01-rock-gate.jpg)](https://lihaoyang20070422-cmd.github.io/Astraea-Academy/)
 
 从半山的岩门出来，越过湖面就能看见星穹学院。这里只有一座吊桥通往湖心。黄昏时，桥上的影子越拉越长，岛上的灯已经亮了。
 
-《星穹学院》是一款第三人称魔法学院探索项目。Windows 64 位测试版正在上传与验证，游戏程序将放在 [GitHub Releases](https://github.com/lihaoyang20070422-cmd/Astraea-Academy/releases)。仓库的 Code → Download ZIP 只包含展示内容。
+《星穹学院》是一段免费的第三人称单人漫游。你可以跟着灯火进入圣堂，也可以在石路尽头转向湖岸，踏进睡莲之间的浅水。
+
+## 进入学院
+
+[**下载 Windows x64 启动包（178.4 MiB）**](https://github.com/lihaoyang20070422-cmd/Astraea-Academy/releases/download/v1.3-beta/Astraea-Academy-v1.3-beta-Win64.zip)　·　[安装说明与离线分卷](https://github.com/lihaoyang20070422-cmd/Astraea-Academy/releases/tag/v1.3-beta)　·　[校验值](https://github.com/lihaoyang20070422-cmd/Astraea-Academy/releases/download/v1.3-beta/SHA256SUMS.txt)
+
+1. 完整解压下载的 ZIP，打开 `Astraea-Academy.exe`。首次运行时请阅读使用条款。
+2. 选择「下载并启动」。启动器会从本次发布补齐约 **8.42 GiB** 场景数据，支持暂停续传和完整性校验，完成后可以离线游玩。
+3. 用 **WASD** 移动，鼠标环顾，按住 **H** 查看所有操作。按 **G** 到湿地，按 **R** 回到当前定位点，按 **V** 近看，按 **Esc** 退出。
+
+需要 Windows 10 或 11 x64、DirectX 12 和 Shader Model 6.6。建议预留 12 GB 空间，手动下载分卷并离线合并时预留 22 GB。首次载入可能超过一分钟。启动器未做代码签名。
+
+> 获取游戏请用上方的启动包。GitHub 的 **Code → Download ZIP** 和 **Source code** 下载的是网页与图集。
 
 ## 沿途实景
 
@@ -60,3 +72,9 @@
 | 石路与湿地 | 桥头与正门之间增加了可步行的草坡、苔石与浅滩。走进浅水会带起涟漪。 |
 | 材质与光照 | 石板凹处留有积水，凸起处保留粗糙感。圣堂高窗、柱后暗部与桌边烛光呈现不同的光照层次。 |
 | 脚步声 | 木桥、露天石板、室内石地、湿泥和浅水分别使用六种声音。半淹的岩石会根据实际落脚处切换声音。 |
+
+### 查看图集
+
+[在线图集](https://lihaoyang20070422-cmd.github.io/Astraea-Academy/)支持按区域筛选。在展示页中点开缩略图后，可用左右方向键翻页，按 Esc 关闭大图。手机上可以左右滑动。下载仓库并解压后，直接打开 `index.html` 也能离线浏览。
+
+画面来自 Windows 独立测试版与引擎中的实时场景。公开内容包括展示页、图集和可玩测试版。可编辑工程与制作素材保留在本地。
