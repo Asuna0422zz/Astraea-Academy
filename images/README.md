@@ -15,4 +15,4 @@
 
 学院建筑以 Blender 建模，岛屿、石路、湿地植物和水面按学院尺度制作，在 Unreal Engine 中完成实时光照和第三人称漫游。环境使用了 [Poly Haven](https://polyhaven.com/) 的部分扫描素材，包括 [蕨类](https://polyhaven.com/a/fern_02)、[苔石](https://polyhaven.com/a/rock_moss_set_01)、[树木](https://polyhaven.com/a/island_tree_01)和[泥地](https://polyhaven.com/a/mud_forest)。感谢 Rob Tuytel、Rico Cilliers、Kless Gyzen、eye-candy.xyz 等素材作者。
 
-公开内容仅用于展示本次测试的画面与设计。仓库不包含游戏程序、开发工程、角色模型、独立素材包或音频文件。
+画面记录的是 V1.3 测试版。Windows 游戏程序和运行所需的场景数据通过 [GitHub Releases](https://github.com/lihaoyang20070422-cmd/Astraea-Academy/releases) 单独分发。公开仓库不包含可编辑工程或独立素材包。
