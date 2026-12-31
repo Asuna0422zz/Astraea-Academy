@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0c1215">
+  <title>星穹学院 · Astraea Academy | V1.3 测试版</title>
+  <meta name="description" content="从半山岩门到北廊，跟随十二幅画面穿过湖岛湿地、玫瑰圣堂与星穹大殿。星穹学院 V1.3 测试版实机图集与 Windows 版下载。">
+  <meta property="og:title" content="星穹学院 · Astraea Academy | V1.3 测试版">
+  <meta property="og:description" content="黄昏时分，一座吊桥通向湖心的魔法学院。十二幅游戏实机与引擎画面。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://lihaoyang20070422-cmd.github.io/Astraea-Academy/images/01-rock-gate.jpg">
+  <meta property="og:image:alt" content="暮色中的湖心学院，洞口石栏前站着一名披蓝斗篷的旅人">
+  <link rel="icon" href="astrolabe.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#gallery">跳至实机图集</a>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19M14 5l7 7-7 7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19M5 14l7 7 7-7"/></symbol>
+  </svg>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="#top" aria-label="星穹学院首页"><img src="astrolabe.svg" alt="" width="43" height="43"><span lang="en">Astraea Academy</span></a>
+      <nav aria-label="主导航">
+        <a href="#gallery">实机图集</a>
+        <a class="notes-nav" href="#notes">版本说明</a>
+        <a href="#download" class="play-nav">获取游戏</a>
+        <a href="https://github.com/lihaoyang20070422-cmd/Astraea-Academy" class="out">GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-label="星穹学院全景">
+      <div class="sky">
+        <img id="panorama" src="images/01-rock-gate.jpg" srcset="images/preview-01-rock-gate.jpg 960w, images/01-rock-gate.jpg 2560w" sizes="(max-width: 720px) 140vw, 100vw" width="2560" height="1440" alt="暮色中的湖心学院，洞口石栏前站着一名披蓝斗篷的旅人" fetchpriority="high">
+      </div>
+      <div class="wrap hero-inner">
+        <div class="hero-heading">
+          <div class="kicker"><span class="starline" aria-hidden="true"></span> V1.3 测试版</div>
+          <h1>星穹学院</h1>
+          <p>黄昏时分，一座吊桥通向湖心的魔法学院。</p>
+          <div class="hero-actions"><a class="explore" href="#gallery">浏览图集 <svg aria-hidden="true"><use href="#down"/></svg></a><a href="#download" class="play-link">Windows 测试版 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        </div>
+        <div class="reel js" role="group" aria-label="切换封面">
+          <p aria-live="polite" aria-atomic="true" class="current"><span id="current-location">岩门观湖台</span><span class="count"><b id="slide-no">01</b><i></i>12</span></p>
+          <div class="switches">
+            <button type="button" class="icon prev" aria-label="上一幅封面"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button type="button" class="icon next" aria-label="下一幅封面"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button type="button" class="icon expand" aria-label="放大当前画面"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="gallery wrap" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-top">
+        <div><p class="label" lang="en">Field Gallery</p><h2 id="gallery-title">实机图集</h2></div>
+        <div class="filters js" role="group" aria-label="选择图集区域">
+            <button type="button" aria-pressed="true" data-collection="all">全部 <small>12</small></button>
+            <button type="button" aria-pressed="false" data-collection="0">登岛</button>
+            <button type="button" aria-pressed="false" data-collection="1">湿地</button>
+            <button type="button" aria-pressed="false" data-collection="2">殿堂</button>
+            <button type="button" aria-pressed="false" data-collection="3">书库与北廊</button>
+        </div>
+      </div>
+      <p class="gallery-hint">从半山岩门到北廊，点开画面查看大图。</p>
+      <p role="status" id="filter-info" class="sr"></p>
+      <ol class="plates">
+        <li data-set="0">
+          <a class="plate" href="images/01-rock-gate.jpg" aria-label="放大查看岩门观湖台">
+            <span class="frame"><img src="images/preview-01-rock-gate.jpg" alt="暮色中的湖心学院，洞口石栏前站着一名披蓝斗篷的旅人" width="960" height="540" decoding="async" loading="lazy"><span class="magnify"><svg aria-hidden="true"><use href="#expand"/></svg></span></span>
+            <span class="caption"><span class="index">01</span><span class="location">岩门观湖台</span></span>
+          </a>
+          <p class="detail">一盏灯立在山洞出口。隔着湖水，钟塔和主殿的穹顶从暮色里显出来。</p>
+        </li>
+        <li data-set="0">
+          <a class="plate" href="images/02-bridge.jpg" aria-label="放大查看湖上吊桥">
+            <span class="frame"><img src="images/preview-02-bridge.jpg" alt="木吊桥横跨湖面，左侧夕阳透过桥栏，在桥板上投下长影" width="960" height="540" decoding="async" loading="lazy"><span class="magnify"><svg aria-hidden="true"><use href="#expand"/></svg></span></span>
+            <span class="caption"><span class="index">02</span><span class="location">湖上吊桥</span></span>
+          </a>
+          <p class="detail">两列桥索一直通到岛上。斜阳从栏杆间穿过，在木板上投下一道道长影。</p>
+        </li>
+        <li data-set="0">
+          <a class="plate" href="images/03-causeway.jpg" aria-label="放大查看下桥石路">
+            <span class="frame"><img src="images/preview-03-causeway.jpg" alt="两盏石灯夹着一条潮湿的石路，远处是雾中的学院正门" width="960" height="540" decoding="async" loading="lazy"><span class="magnify"><svg aria-hidden="true"><use href="#expand"/></svg></span></span>
+            <span class="caption"><span class="index">03</span><span class="location">下桥石路</span></span>
+          </a>
+          <p class="detail">从桥头到学院门前还有约 72 米。石缝里积着水，接住了路灯的倒影。</p>
+        </li>
+        <li data-set="1">
+          <a class="plate" href="images/04-grove.jpg" aria-label="放大查看林下草坡">
+            <span class="frame"><img src="images/preview-04-grove.jpg" alt="旅人站在湿草和苔石之间，身后树影掩映着学院" width="960" height="540" decoding="async" loading="lazy"><span class="magnify"><svg aria-hidden="true"><use href="#expand"/></svg></span></span>
+            <span class="caption"><span class="index">04</span><span class="location">林下草坡</span></span>
+          </a>
+          <p class="detail">在石路右侧离开主路。绕过树根和长满苔藓的石头，还能从草坡上望见正门。</p>
+        </li>
+        <li data-set="1">
+          <a class="plate" href="images/05-understory.jpg" aria-label="放大查看草叶近看">
+            <span class="frame"><img src="images/preview-05-understory.jpg" alt="草丛近景里，锯齿状的蕨叶与带褐斑的长叶交叠" width="960" height="540" decoding="async" loading="lazy"><span class="magnify"><svg aria-hidden="true"><use href="#expand"/></svg></span></span>
+            <span class="caption"><span class="index">05</span><span class="location">草叶近看</span></span>
+          </a>
+          <p class="detail">把视线放低，能看见蕨叶从枯黄的长草间伸出来，叶缘上还留着褐斑。</p>
+        </li>
+        <li data-set="1">
+          <a class="plate" href="images/06-shallows.jpg" aria-label="放大查看睡莲浅滩">
+            <span class="frame"><img src="images/preview-06-shallows.jpg" alt="旅人涉过睡莲旁的浅水，水面映出夕阳，雾后立着石阶和拱门" width="960" height="540" decoding="async" loading="lazy"><span class="magnify"><svg aria-hidden="true"><use href="#expand"/></svg></span></span>
+            <span class="caption"><span class="index">06</span><span class="location">睡莲浅滩</span></span>
+          </a>
+          <p class="detail">石路左边的浅水一直漫到岩石边。涉水时，涟漪从脚边散开，睡莲浮在水面上。</p>
+        </li>
+        <li data-set="2">
+          <a class="plate" href="images/07-entrance.jpg" aria-label="放大查看正门石阶">
+            <span class="frame"><img src="images/preview-07-entrance.jpg" alt="宽阔的石阶通向尖拱门，阶前是金色星盘，沿途有成排的灯" width="960" height="540" decoding="async" loading="lazy"><span class="magnify"><svg aria-hidden="true"><use href="#expand"/></svg></span></span>
+            <span class="caption"><span class="index">07</span><span class="location">正门石阶</span></span>
+          </a>
+          <p class="detail">灯下的星盘嵌在第一级台阶前。沿着两列石栏向上，门楣上的星徽渐渐清晰。</p>
+        </li>
+        <li data-set="2">
+          <a class="plate" href="images/08-rose-chapel.jpg" aria-label="放大查看玫瑰圣堂">
+            <span class="frame"><img src="images/preview-08-rose-chapel.jpg" alt="玫瑰圣堂的高窗投下蓝色窗影，过道两侧排列着深色木席" width="960" height="540" decoding="async" loading="lazy"><span class="magnify"><svg aria-hidden="true"><use href="#expand"/></svg></span></span>
+            <span class="caption"><span class="index">08</span><span class="location">玫瑰圣堂</span></span>
+          </a>
+          <p class="detail">窗格的影子横过过道，几乎落到脚边。祭台旁的烛火只照亮了一小圈木雕。</p>
+        </li>
+        <li data-set="2">
+          <a class="plate" href="images/09-umbra.jpg" aria-label="放大查看星穹大殿">
+            <span class="frame"><img src="images/preview-09-umbra.jpg" alt="旅人立在敞开的门内，大殿的石柱围着一幅圆形地面星图" width="960" height="540" decoding="async" loading="lazy"><span class="magnify"><svg aria-hidden="true"><use href="#expand"/></svg></span></span>
+            <span class="caption"><span class="index">09</span><span class="location">星穹大殿</span></span>
+          </a>
+          <p class="detail">穿过厚重的双扇门，先看见地上的圆形星图，再沿着柱身望向高处的窗。</p>
+        </li>
+        <li data-set="3">
+          <a class="plate" href="images/10-library.jpg" aria-label="放大查看大书库">
+            <span class="frame"><img src="images/preview-10-library.jpg" alt="大书库里，青色窗光落在圆形地砖和陈列的黄铜仪器上" width="960" height="540" decoding="async" loading="lazy"><span class="magnify"><svg aria-hidden="true"><use href="#expand"/></svg></span></span>
+            <span class="caption"><span class="index">10</span><span class="location">大书库</span></span>
+          </a>
+          <p class="detail">从高窗透进来的光带着青色。桌边的烛台和黄铜仪器却仍然泛着暖光。</p>
+        </li>
+        <li data-set="3">
+          <a class="plate" href="images/11-ephemeris.jpg" aria-label="放大查看西翼星历桌">
+            <span class="frame"><img src="images/preview-11-ephemeris.jpg" alt="烛台下摊开的星历书，右侧放着三本叠放的书和蘸水笔" width="960" height="540" decoding="async" loading="lazy"><span class="magnify"><svg aria-hidden="true"><use href="#expand"/></svg></span></span>
+            <span class="caption"><span class="index">11</span><span class="location">西翼星历桌</span></span>
+          </a>
+          <p class="detail">右页摊着一幅星图，左页密密写满了字。手边的羽毛笔还插在墨水瓶里。</p>
+        </li>
+        <li data-set="3">
+          <a class="plate" href="images/12-north-gallery.jpg" aria-label="放大查看北廊望湖">
+            <span class="frame"><img src="images/preview-12-north-gallery.jpg" alt="执杖的巨像矗立湖中，远山和湖面之间浮着一层雾" width="960" height="540" decoding="async" loading="lazy"><span class="magnify"><svg aria-hidden="true"><use href="#expand"/></svg></span></span>
+            <span class="caption"><span class="index">12</span><span class="location">北廊望湖</span></span>
+          </a>
+          <p class="detail">从北廊回望湖面。三尊巨像分立在岛外的水中，正北的执杖者向群山抬起一只手。</p>
+        </li>
+      </ol>
+    </section>
+    <section class="notes" id="notes" aria-labelledby="version">
+      <div class="wrap notes-inner">
+        <div class="intro">
+          <p class="label" lang="en">Edition Notes</p>
+          <h2 id="version">V1.3 测试版</h2>
+          <p class="sub">湖岛湿地</p>
+          <p>《星穹学院》是一座可以步行探索的魔法学院。群山围住湖面，唯一的吊桥从岩门伸向岛岸。这一版把桥头与正门之间的路留给了湿地。</p>
+          <div class="meta">Unreal Engine 5.9 <span>·</span> Windows <span>·</span> 第三人称</div>
+        </div>
+        <div class="changes">
+          <article><span aria-hidden="true">I</span><div><h3>桥与岛之间</h3><p>主岛约 8.82 公顷，学院和庭院占了约四分之一。下桥后沿石路再走约 72 米到达正门，也可以离开主路，穿过草坡，走进浅滩。</p></div></article>
+          <article><span aria-hidden="true">II</span><div><h3>脚下的声音</h3><p>木桥、露天石板、室内石地、湿泥和浅水共有 30 种落脚声。走过半淹的岩石，鞋底一踏上露出水面的石顶，水声就换成了清脆的脚步声。</p></div></article>
+          <article><span aria-hidden="true">III</span><div><h3>暮色下的石与木</h3><p>路灯的倒影聚在石缝和凹处。走进圣堂，窗影横过地砖，背光的石柱逐渐隐入暗处。来到西翼，烛光照亮木纹与书页上的星图。</p></div></article>
+        </div>
+      </div>
+      <div class="wrap scope">
+        <span class="spark" aria-hidden="true">✦</span>
+        <p>图集收录 Windows 测试版实机与引擎内的实时画面。点击大图可查看未经裁剪的完整构图。</p>
+        <a href="https://github.com/lihaoyang20070422-cmd/Astraea-Academy/tree/main/images#readme" class="out">画面来源 <svg aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+    </section>
+    <section id="download" aria-labelledby="download-title">
+      <div class="wrap download">
+        <div class="get-game">
+          <p class="label" lang="en">Windows · 64-bit</p>
+          <h2 id="download-title">来学院走走</h2>
+          <p>V1.3 测试版　·　单人探索　·　免费</p>
+          <p class="pending">Windows 测试包正在上传和校验。</p>
+          <a class="out" href="https://github.com/lihaoyang20070422-cmd/Astraea-Academy/releases">查看 GitHub 发布页 <svg aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+        <div class="steps">
+          <h3>初次进入</h3>
+          <ol>
+            <li>解压完整的 ZIP 文件，打开 <bdi>Astraea-Academy.exe</bdi>。</li>
+            <li>阅读使用条款后，选择「下载并启动」。首次需从 GitHub 补齐约 8.42 GiB 场景数据，支持暂停续传。准备完成后可离线游玩。</li>
+            <li>按 <kbd>H</kbd> 查看操作，按 <kbd>G</kbd> 直达湿地，按 <kbd>R</kbd> 回到当前定位点。</li>
+          </ol>
+          <p>Windows 10 / 11 x64，需支持 DirectX 12 与 SM 6.6 的显卡。建议预留 12 GB 空间，离线合并时预留 22 GB。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <a class="brand" href="#top" aria-label="星穹学院首页"><img src="astrolabe.svg" alt="" width="34" height="34"><span lang="en">Astraea Academy</span></a>
+      <a class="out" href="https://github.com/lihaoyang20070422-cmd/Astraea-Academy">GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+      <a class="up" href="#top">回到顶部 <svg aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="viewer" aria-labelledby="photo-title" aria-describedby="photo-caption">
+    <div class="lightbox">
+      <div class="viewer-head">
+        <div class="plate-no" id="photo-position"></div>
+        <a class="out" id="source" href="images/01-rock-gate.jpg" target="_blank" rel="noopener">单独打开 <svg aria-hidden="true"><use href="#external"/></svg></a>
+        <button type="button" class="icon close" autofocus aria-label="关闭大图"><svg aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="viewer-image"><img id="photo" alt=""><span id="loading" role="status"></span></div>
+      <div class="viewer-foot">
+        <div class="words" aria-live="polite" aria-atomic="true"><h2 id="photo-title"></h2><p id="photo-caption"></p></div>
+        <div class="switches">
+          <button type="button" class="icon prev" aria-label="上一张"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button type="button" class="icon next" aria-label="下一张"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
