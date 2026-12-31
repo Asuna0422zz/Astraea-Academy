@@ -2,7 +2,7 @@
 
 <img src="astrolabe.svg" width="56" alt="">
 
-# 星穹学院 · Astraea Academy
+# Astraea Academy
 
 **V1.3 测试版**　·　湖岛湿地　·　Unreal Engine 5.9
 
